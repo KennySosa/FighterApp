@@ -1,0 +1,199 @@
+
+========================================
+Battle Report — Tue May 12 14:10:54 PDT 2026
+========================================
+=== BATTLE START: YAIBA vs KAIDO ===
+
+--- Round 1: Opening Attacks ---
+Goku attacks Juiren!
+Juiren HP: 20
+Juiren attacks Goku!
+Goku HP: 28
+Gohan attacks Tien!
+Tien HP: 5
+Tien attacks Gohan!
+Gohan HP: 45
+Goten attacks Master Roshi!
+Master Roshi HP: 10
+Master Roshi attacks Goten!
+Goten HP: 50
+
+🦍 THE GREAT APE APPEARS TO FIGHT ALL WHO DARES! 🦍
+Great Ape crushes Goku instantly!
+Great Ape crushes Juiren instantly!
+
+--- All survivors must defeat the Great Ape! ---
+Gohan attacks Great Ape!
+Great Ape HP: 155
+Goten attacks Great Ape!
+Great Ape HP: 95
+Tien attacks Great Ape!
+Great Ape HP: 40
+Master Roshi attacks Great Ape!
+Great Ape HP: 0
+
+The Great Ape has been defeated!
+
+--- Survivors power up for the final round! ---
+
+--- Final Showdown ---
+Gohan vs Tien
+Tien HP: 0
+Tien is defeated!
+Gohan vs Master Roshi
+Master Roshi HP: 0
+Master Roshi is defeated!
+
+=== BATTLE OVER ===
+YAIBA WINS!
+
+========================================
+Battle Report — Tue May 12 14:11:35 PDT 2026
+========================================
+=== BATTLE START: YAIBA vs KAIDO ===
+
+--- Round 1: Opening Attacks ---
+Goku attacks Juiren!
+Juiren HP: 0
+Juiren attacks Goku!
+Goku HP: 0
+Gohan attacks Tien!
+Tien HP: 0
+Tien attacks Gohan!
+Gohan HP: 0
+Goten attacks Master Roshi!
+Master Roshi HP: 0
+Master Roshi attacks Goten!
+Goten HP: 10
+
+🦍 THE GREAT APE APPEARS TO FIGHT ALL WHO DARES! 🦍
+Great Ape crushes Goten instantly!
+
+--- All survivors must defeat the Great Ape! ---
+
+The Great Ape wiped everyone out...
+
+=== BATTLE OVER ===
+It's a draw!
+
+========================================
+Battle Report — Tue May 12 14:13:31 PDT 2026
+========================================
+=== BATTLE START: EAST vs WEST ===
+
+--- Round 1: Opening Attacks ---
+Goku attacks Goku!
+Goku HP: 0
+Goku attacks Goku!
+Goku HP: 0
+Goku attacks Goku!
+Goku HP: 0
+Goku attacks Goku!
+Goku HP: 0
+Goku attacks Goku!
+Goku HP: 0
+Goku attacks Goku!
+Goku HP: 0
+
+🦍 THE GREAT APE APPEARS TO FIGHT ALL WHO DARES! 🦍
+
+--- All survivors must defeat the Great Ape! ---
+
+The Great Ape wiped everyone out...
+
+=== BATTLE OVER ===
+It's a draw!
+
+========================================
+Battle Report — Tue May 12 14:15:40 PDT 2026
+========================================
+=== BATTLE START: NA vs EU ===
+
+--- Round 1: Opening Attacks ---
+Master Roshi attacks Trunks!
+Trunks HP: 50
+Trunks attacks Master Roshi!
+Master Roshi HP: 5
+Krillin attacks Tien!
+Tien HP: 35
+Tien attacks Krillin!
+Krillin HP: 25
+Tien attacks Master Roshi!
+Master Roshi HP: 15
+Master Roshi attacks Tien!
+Tien HP: 45
+
+🦍 THE GREAT APE APPEARS TO FIGHT ALL WHO DARES! 🦍
+Great Ape crushes Master Roshi instantly!
+Great Ape crushes Trunks instantly!
+
+--- All survivors must defeat the Great Ape! ---
+Krillin attacks Great Ape!
+Great Ape HP: 185
+Tien attacks Great Ape!
+Great Ape HP: 130
+Tien attacks Great Ape!
+Great Ape HP: 75
+Master Roshi attacks Great Ape!
+Great Ape HP: 35
+Great Ape attacks Krillin for 45 damage!
+Krillin HP: 0
+Great Ape attacks Tien for 45 damage!
+Tien HP: 0
+Great Ape attacks Tien for 45 damage!
+Tien HP: 0
+Great Ape attacks Master Roshi for 45 damage!
+Master Roshi HP: 0
+
+The Great Ape wiped everyone out...
+
+=== BATTLE OVER ===
+It's a draw!
+
+========================================
+Battle Report — Tue May 12 14:18:23 PDT 2026
+========================================
+=== BATTLE START: CONQUEST vs DOMMINATION ===
+
+--- Round 1: Opening Attacks ---
+Cell attacks Trunks!
+Trunks HP: 3
+Trunks attacks Cell!
+Cell HP: 55
+Piccolo attacks Vegeta!
+Vegeta HP: 25
+Vegeta attacks Piccolo!
+Piccolo HP: 12
+Bardock attacks Goten!
+Goten HP: 20
+Goten attacks Bardock!
+Bardock HP: 40
+
+🦍 THE GREAT APE APPEARS TO FIGHT ALL WHO DARES! 🦍
+Great Ape crushes Cell instantly!
+Great Ape crushes Trunks instantly!
+
+--- All survivors must defeat the Great Ape! ---
+Piccolo attacks Great Ape!
+Great Ape HP: 160
+Bardock attacks Great Ape!
+Great Ape HP: 90
+Vegeta attacks Great Ape!
+Great Ape HP: 2
+Goten attacks Great Ape!
+Great Ape HP: 0
+
+The Great Ape has been defeated!
+
+--- Survivors power up for the final round! ---
+
+--- Final Showdown ---
+Piccolo vs Vegeta
+Vegeta HP: 0
+Vegeta is defeated!
+Piccolo vs Goten
+Goten HP: 0
+Goten is defeated!
+
+=== BATTLE OVER ===
+CONQUEST WINS!
