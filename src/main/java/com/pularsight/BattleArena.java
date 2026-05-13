@@ -112,7 +112,12 @@ public class BattleArena {
         Fighter f = switch (type) {
             case "saiyan"   -> new Saiyan(name, power, health);
             case "namekian" -> new Namekian(name, power, health);
-            default         -> new Fighter(name, power, health);
+            default         -> new Fighter(name, power, health) {
+                @Override
+                void specialAblily() {
+
+                }
+            };
         };
 
         team.add(f);
@@ -178,7 +183,12 @@ public class BattleArena {
         log("\n🦍 THE GREAT APE APPEARS TO FIGHT ALL WHO DARES! 🦍");
         System.out.println("\n🦍 THE GREAT APE APPEARS TO FIGHT ALL WHO DARES! 🦍");
 
-        Fighter greatApe = new Fighter("Great Ape", 4500, 235);
+        Fighter greatApe = new Fighter("Great Ape", 4500, 235) {
+            @Override
+            void specialAblily() {
+
+            }
+        };
 
         if (!pAlive.isEmpty()) {
             Fighter victim = pAlive.remove(0);
@@ -306,7 +316,12 @@ public class BattleArena {
         return switch (row[3]) {
             case "saiyan"   -> new Saiyan(row[0], Integer.parseInt(row[1]), Integer.parseInt(row[2]));
             case "namekian" -> new Namekian(row[0], Integer.parseInt(row[1]), Integer.parseInt(row[2]));
-            default         -> new Fighter(row[0], Integer.parseInt(row[1]), Integer.parseInt(row[2]));
+            default         -> new Fighter(row[0], Integer.parseInt(row[1]), Integer.parseInt(row[2])) {
+                @Override
+                void specialAblily() {
+                    
+                }
+            };
         };
     }
 

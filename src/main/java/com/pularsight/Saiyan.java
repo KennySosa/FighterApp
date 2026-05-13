@@ -8,6 +8,11 @@ public class Saiyan extends Fighter {
         super(name, powerLevel, health);
     }
 
+    @Override
+    void specialAblily() {
+
+    }
+
     public void transform() {
         if (!transformed) {
             int newPowerLevel = getPowerLevel() * 2;

@@ -9,7 +9,12 @@ public class Main {
         Saiyan goku = new Saiyan("Goku", 9001, 100);
 
         // TODO 2: Create a Fighter object called frieza
-        Fighter frieza = new Fighter("Frieza", 8500, 100);
+        Fighter frieza = new Fighter("Frieza", 8500, 100) {
+            @Override
+            void specialAblily() {
+
+            }
+        };
 
         // TODO 3: Let Goku attack
         goku.attack(frieza);

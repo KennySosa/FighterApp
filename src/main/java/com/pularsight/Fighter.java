@@ -1,10 +1,11 @@
 package com.pularsight;
 
-public class Fighter {
+public abstract class Fighter {
     private String name;
     private int powerLevel;
     private int health;
     private int maxHealth;
+
 
     public Fighter(String name, int powerLevel, int health) {
         this.name = name;
@@ -12,6 +13,7 @@ public class Fighter {
         this.health = health;
         this.maxHealth = health;
     }
+    abstract void specialAblily();
 
     public void attack(Fighter target) {
         int damage = powerLevel / 100;
@@ -39,5 +41,6 @@ public class Fighter {
     @Override
     public String toString() {
         return name + " | Power: " + powerLevel + " | HP: " + health;
+
     }
 }
